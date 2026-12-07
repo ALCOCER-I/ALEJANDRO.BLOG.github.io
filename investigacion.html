@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Investigación y creación de textos | Edgar Alejandro Alcocer Huanca</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="investigacion.css" />
+</head>
+<body>
+
+  <!-- Barra de navegación superior -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand">EAAH / BLOG</a>
+      <nav class="nav-links" aria-label="Navegación del blog">
+        <a href="index.html">Inicio</a>
+        <a href="investigacion.html" class="active-link">Investigación y textos</a>
+        <a href="practica-alumnos.html">Práctica y material</a>
+        <a href="bitacora-laboral.html">Bitácora laboral</a>
+        <a href="bitacora-personal.html">Bitácora personal</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Título grande sobre fondo plomo elegante -->
+  <section class="plomo-hero">
+    <div class="plomo-hero-inner">
+      <p class="eyebrow">ESTUDIOS · ENSAYOS · NOTAS ACADÉMICAS Y REDACCIÓN</p>
+      <h1>Investigación y Creación de Textos</h1>
+      <p class="hero-subtitle">
+        Trabajos organizados en investigaciones avaladas y textos varios, divididos por área y ordenables por fecha.
+      </p>
+    </div>
+  </section>
+
+  <!-- Franja destacada con imagen de fondo configurable -->
+  <div class="banner-franja" data-franja-img="franja-investigacion.jpg" role="region" aria-label="Franja de investigación y creación de textos">
+    <div class="banner-franja-inner">
+      <span class="franja-dot"></span>
+      <span class="franja-texto">INVESTIGACIÓN Y CREACIÓN DE TEXTOS</span>
+      <span class="franja-contador" id="contador-textos">Mostrando textos</span>
+    </div>
+  </div>
+
+  <main class="container">
+    <!-- Caja principal de textos e investigaciones -->
+    <section class="textos-box-wrapper" aria-label="Caja de investigaciones y textos">
+      <div class="box-toolbar">
+        <!-- Selección entre Investigaciones avaladas y Textos varios -->
+        <div class="tipo-selector" role="group" aria-label="Seleccionar categoría de texto">
+          <button class="tipo-btn active" data-tipo="todos">Todos</button>
+          <button class="tipo-btn" data-tipo="avalada">Investigaciones avaladas</button>
+          <button class="tipo-btn" data-tipo="varios">Textos varios</button>
+        </div>
+
+        <div class="orden-control">
+          <label for="orden-fecha" class="orden-label">Ordenar por fecha:</label>
+          <select id="orden-fecha" class="orden-select">
+            <option value="desc">Más recientes primero</option>
+            <option value="asc">Más antiguos primero</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Pestañas / filtros de las 4 áreas -->
+      <div class="area-bar" role="group" aria-label="Dividir por área">
+        <button class="area-btn active" data-area="todas">Todas las áreas</button>
+        <button class="area-btn" data-area="matematica">Matemática</button>
+        <button class="area-btn" data-area="filosofia">Filosofía</button>
+        <button class="area-btn" data-area="pedagogia">Pedagogía</button>
+        <button class="area-btn" data-area="ciencia-computacion">Ciencia de la Computación</button>
+      </div>
+
+      <!-- Caja donde aparecen los textos -->
+      <div class="textos-box" id="textos-box">
+
+        <!-- EJEMPLO 1: INVESTIGACIÓN AVALADA · MATEMÁTICA -->
+        <article class="texto-item" data-tipo="avalada" data-area="matematica" data-fecha="2026-11-25">
+          <div class="texto-main">
+            <span class="tipo-badge avalada">INVESTIGACIÓN AVALADA</span>
+            <div class="texto-info">
+              <div class="texto-meta">
+                <span class="area-tag">Matemática</span>
+                <time class="texto-date" datetime="2026-11-25">25 nov 2026</time>
+              </div>
+              <h2 class="texto-title">Título de investigación avalada en Matemática</h2>
+              <p class="texto-desc">Resumen breve del estudio, metodología o resultado principal y referencia de aval/publicación.</p>
+            </div>
+          </div>
+          <div class="texto-actions">
+            <a href="textos/matematica-investigacion-01.pdf" class="btn-texto" target="_blank" rel="noopener">Leer / PDF ↗</a>
+          </div>
+        </article>
+
+        <!-- EJEMPLO 2: TEXTO VARIOS · FILOSOFÍA -->
+        <article class="texto-item" data-tipo="varios" data-area="filosofia" data-fecha="2026-11-14">
+          <div class="texto-main">
+            <span class="tipo-badge varios">TEXTOS VARIOS</span>
+            <div class="texto-info">
+              <div class="texto-meta">
+                <span class="area-tag">Filosofía</span>
+                <time class="texto-date" datetime="2026-11-14">14 nov 2026</time>
+              </div>
+              <h2 class="texto-title">Ensayo o nota filosófica sobre técnica, verdad y comprensión</h2>
+              <p class="texto-desc">Reflexión personal y conceptual escrita fuera de un formato de paper formal.</p>
+            </div>
+          </div>
+          <div class="texto-actions">
+            <a href="textos/filosofia-nota-01.html" class="btn-texto">Abrir texto →</a>
+          </div>
+        </article>
+
+        <!-- EJEMPLO 3: INVESTIGACIÓN AVALADA · PEDAGOGÍA -->
+        <article class="texto-item" data-tipo="avalada" data-area="pedagogia" data-fecha="2026-10-29">
+          <div class="texto-main">
+            <span class="tipo-badge avalada">INVESTIGACIÓN AVALADA</span>
+            <div class="texto-info">
+              <div class="texto-meta">
+                <span class="area-tag">Pedagogía</span>
+                <time class="texto-date" datetime="2026-10-29">29 oct 2026</time>
+              </div>
+              <h2 class="texto-title">Propuesta o estudio pedagógico sobre comprensión de conceptos</h2>
+              <p class="texto-desc">Trabajo respaldado con observaciones de aula, diseño didáctico y conclusiones.</p>
+            </div>
+          </div>
+          <div class="texto-actions">
+            <a href="textos/pedagogia-estudio-01.pdf" class="btn-texto" target="_blank" rel="noopener">Leer / PDF ↗</a>
+          </div>
+        </article>
+
+        <!-- EJEMPLO 4: TEXTO VARIOS · CIENCIA DE LA COMPUTACIÓN -->
+        <article class="texto-item" data-tipo="varios" data-area="ciencia-computacion" data-fecha="2026-10-10">
+          <div class="texto-main">
+            <span class="tipo-badge varios">TEXTOS VARIOS</span>
+            <div class="texto-info">
+              <div class="texto-meta">
+                <span class="area-tag">Ciencia de la Computación</span>
+                <time class="texto-date" datetime="2026-10-10">10 oct 2026</time>
+              </div>
+              <h2 class="texto-title">Apuntes sobre fundamentos algorítmicos y estadística aplicada</h2>
+              <p class="texto-desc">Nota técnica de lectura y síntesis para organizar ideas y ejemplos propios.</p>
+            </div>
+          </div>
+          <div class="texto-actions">
+            <a href="textos/computacion-apuntes-01.html" class="btn-texto">Abrir texto →</a>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-msg" id="empty-msg" hidden>
+        No hay textos registrados para esta combinación de selección y área todavía.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>Edgar Alejandro Alcocer Huanca · Investigación y creación de textos</p>
+      <a href="index.html" class="back-link">← Volver al inicio</a>
+    </div>
+  </footer>
+
+  <script src="investigacion.js"></script>
+</body>
+</html>

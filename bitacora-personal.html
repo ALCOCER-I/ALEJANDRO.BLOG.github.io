@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bitácora personal | Edgar Alejandro Alcocer Huanca</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="bitacora-personal.css" />
+</head>
+<body>
+
+  <!-- Indicador superior de avance al hacer scroll -->
+  <div class="scroll-progress-wrap" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Barra de navegación superior -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand">EAAH / BLOG</a>
+      <nav class="nav-links" aria-label="Navegación del blog">
+        <a href="index.html">Inicio</a>
+        <a href="investigacion.html">Investigación</a>
+        <a href="practica-alumnos.html">Práctica</a>
+        <a href="bitacora-laboral.html">Bitácora laboral</a>
+        <a href="bitacora-personal.html" class="active-link">Bitácora personal</a>
+        <a href="gustos-e-intereses.html">Gustos</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Título grande sobre fondo plomo elegante -->
+  <section class="plomo-hero">
+    <div class="plomo-hero-inner">
+      <p class="eyebrow">COTIDIANIDAD · REFLEXIONES · ENCUENTROS Y LECTURAS</p>
+      <h1>Bitácora Personal</h1>
+      <p class="hero-subtitle">
+        Notas personales, momentos cotidianos, conversaciones y reflexiones fuera de lo laboral, divididas por años y con imágenes.
+      </p>
+    </div>
+  </section>
+
+  <!-- Franja destacada con imagen de fondo configurable -->
+  <div class="banner-franja" data-franja-img="franja-personal.jpg" role="region" aria-label="Franja de bitácora personal">
+    <div class="banner-franja-inner">
+      <span class="franja-dot"></span>
+      <span class="franja-texto">BITÁCORA PERSONAL</span>
+      <span class="franja-contador" id="contador-entradas">Cronología escroleable por año</span>
+    </div>
+  </div>
+
+  <main class="container">
+    <!-- Barra de filtro por años -->
+    <div class="year-toolbar">
+      <div class="year-filters" role="group" aria-label="Filtrar bitácora personal por año">
+        <button class="year-btn active" data-year="todos">Todos los años</button>
+        <button class="year-btn" data-year="2026">2026</button>
+        <button class="year-btn" data-year="2025">2025</button>
+        <button class="year-btn" data-year="2024">2024</button>
+      </div>
+
+      <div class="scroll-hint">Desplázate por la línea de tiempo ↓</div>
+    </div>
+
+    <!-- Contenedor principal escroleable de la bitácora personal -->
+    <div class="bitacora-scroll-box" id="bitacora-scroll-box" tabindex="0" aria-label="Línea de tiempo escroleable de bitácora personal">
+
+      <!-- ==================== AÑO 2026 ==================== -->
+      <section class="year-group" data-year="2026" id="anio-2026">
+        <div class="year-header">
+          <span class="year-pill">AÑO 2026</span>
+          <span class="year-line"></span>
+        </div>
+
+        <!-- Separación de línea con fecha -->
+        <div class="fecha-separador">
+          <time class="fecha-texto" datetime="2026-11-24">24 de noviembre de 2026</time>
+          <span class="fecha-linea"></span>
+        </div>
+
+        <article class="entrada-personal">
+          <div class="entrada-media">
+            <img src="img/personal-2026-11.jpg" alt="Momento cotidiano o conversación" />
+            <figcaption>Conversaciones y tardes para pensar con calma</figcaption>
+          </div>
+          <div class="entrada-texto">
+            <span class="entrada-tema">Vida cotidiana · Conversaciones</span>
+            <h2>Charlas largas y ganas de seguir descubriendo</h2>
+            <p>
+              Escribe aquí lo que quieras recordar de este momento: una conversación que te marcó, algo nuevo que aprendiste fuera del trabajo o cómo te sentías en esos días.
+            </p>
+            <p>
+              Puedes añadir otro párrafo con detalles o reflexiones sobre tu propósito personal.
+            </p>
+          </div>
+        </article>
+
+        <!-- Separación de línea con fecha -->
+        <div class="fecha-separador">
+          <time class="fecha-texto" datetime="2026-07-08">08 de julio de 2026</time>
+          <span class="fecha-linea"></span>
+        </div>
+
+        <article class="entrada-personal entrada-invertida">
+          <div class="entrada-media">
+            <img src="img/personal-2026-07.jpg" alt="Paseo, lectura o pausa personal" />
+            <figcaption>Pausas, lecturas y espacios fuera de la rutina</figcaption>
+          </div>
+          <div class="entrada-texto">
+            <span class="entrada-tema">Lecturas y pausas</span>
+            <h2>Volver a lo simple y observar el propio ritmo</h2>
+            <p>
+              Usa esta entrada para registrar lecturas, caminatas, lugares o cambios en tu rutina diaria que te ayudaron a tomar aire.
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <!-- ==================== AÑO 2025 ==================== -->
+      <section class="year-group" data-year="2025" id="anio-2025">
+        <div class="year-header">
+          <span class="year-pill">AÑO 2025</span>
+          <span class="year-line"></span>
+        </div>
+
+        <!-- Separación de línea con fecha -->
+        <div class="fecha-separador">
+          <time class="fecha-texto" datetime="2025-10-12">12 de octubre de 2025</time>
+          <span class="fecha-linea"></span>
+        </div>
+
+        <article class="entrada-personal">
+          <div class="entrada-media">
+            <img src="img/personal-2025-10.jpg" alt="Recuerdo personal del año 2025" />
+            <figcaption>Momentos y personas que dejaron huella en 2025</figcaption>
+          </div>
+          <div class="entrada-texto">
+            <span class="entrada-tema">Encuentros · Aprendizajes de vida</span>
+            <h2>Personas nuevas y preguntas que se quedaron conmigo</h2>
+            <p>
+              Anota aquí vivencias personales del 2025, amistades o encuentros significativos y aquello que empezaste a ver con otra perspectiva.
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <!-- ==================== AÑO 2024 ==================== -->
+      <section class="year-group" data-year="2024" id="anio-2024">
+        <div class="year-header">
+          <span class="year-pill">AÑO 2024</span>
+          <span class="year-line"></span>
+        </div>
+
+        <!-- Separación de línea con fecha -->
+        <div class="fecha-separador">
+          <time class="fecha-texto" datetime="2024-05-03">03 de mayo de 2024</time>
+          <span class="fecha-linea"></span>
+        </div>
+
+        <article class="entrada-personal">
+          <div class="entrada-media">
+            <img src="img/personal-2024-05.jpg" alt="Primeras notas personales registradas" />
+            <figcaption>Primeras páginas de esta bitácora personal</figcaption>
+          </div>
+          <div class="entrada-texto">
+            <span class="entrada-tema">Inicio · Memoria personal</span>
+            <h2>Empezar a guardar lo que importa</h2>
+            <p>
+              Deja aquí tus primeras notas personales de este archivo: qué buscabas en ese momento y qué querías conservar por escrito.
+            </p>
+          </div>
+        </article>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>Edgar Alejandro Alcocer Huanca · Bitácora personal</p>
+      <a href="index.html" class="back-link">← Volver al inicio</a>
+    </div>
+  </footer>
+
+  <script src="bitacora-personal.js"></script>
+</body>
+</html>

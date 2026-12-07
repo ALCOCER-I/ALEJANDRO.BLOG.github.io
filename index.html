@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edgar Alejandro Alcocer Huanca | Blog y Apartados</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand">EAAH / BLOG</a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#apartados">Apartados</a>
+        <a href="investigacion.html">Investigación</a>
+        <a href="#redes-pie">Redes</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Portada cálida marrón/editorial -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Edgar Alejandro<br>Alcocer Huanca</h1>
+        <p class="institution">Solo repite: "La vida es maravillosa" mil y un veces.</p>
+
+        <div class="hero-actions">
+          <a href="#apartados" class="btn btn-primary">CURRICULUM VITAE</a>
+          <button class="btn btn-outline" id="copy-email" data-email="edgaralcocer2432@gmail.com">
+            Copiar correo
+          </button>
+        </div>
+      </div>
+
+      <figure class="hero-photo">
+        <img src="foto-edgar.jpg" alt="Edgar Alejandro Alcocer Huanca" />
+        <figcaption>Arequipa, Perú</figcaption>
+      </figure>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- Apartado: Sobre mí -->
+    <section id="sobre-mi" class="section">
+      <h2 class="section-tag"><span>§01</span> SOBRE MÍ</h2>
+
+      <p class="bio">
+       Me encanta aprender de todo más allá de lo laboral y lo necesario, sentir pasión por la vida, conocer gente nueva y perderme en las buenas conversaciones unido a un deseo enorme de encontrar y construir mi propósito personal.
+      </p>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- Apartados del blog (incluyendo Gustos e intereses) -->
+    <section id="apartados" class="section">
+      <div class="section-header-row">
+        <h2 class="section-tag"><span>§02</span> APARTADOS DEL BLOG</h2>
+
+        <div class="filter-bar" role="group" aria-label="Filtrar apartados">
+          <button class="filter-btn active" data-filter="todos">Todos</button>
+          <button class="filter-btn" data-filter="academico">Académico y Docencia</button>
+          <button class="filter-btn" data-filter="bitacora">Bitácoras</button>
+          <button class="filter-btn" data-filter="personal">Gustos e intereses</button>
+        </div>
+      </div>
+
+      <div class="cards-grid" id="cards-grid">
+        <article class="card" data-category="academico">
+          <span class="tag">01 · Textos y análisis</span>
+          <h3>Investigación – Creación de textos</h3>
+          <p>Estudios, notas técnicas, ensayos y redacción propia.</p>
+          <a href="investigacion.html" class="card-link">Abrir subpágina →</a>
+        </article>
+
+        <article class="card" data-category="academico">
+          <span class="tag">02 · Docencia</span>
+          <h3>Práctica y material de alumno</h3>
+          <p>Guías de ejercicios, simulacros y materiales de apoyo para clases.</p>
+          <a href="practica-alumnos.html" class="card-link">Abrir subpágina →</a>
+        </article>
+
+        <article class="card" data-category="bitacora">
+          <span class="tag-soft">03 · Día a día laboral</span>
+          <h3>Bitácora laboral</h3>
+          <p>Inicios de trabajo, aprendizajes, retos resueltos y ajustes de rutina.</p>
+          <a href="bitacora-laboral.html" class="card-link">Abrir subpágina →</a>
+        </article>
+
+        <article class="card" data-category="bitacora">
+          <span class="tag-soft">04 · Reflexiones</span>
+          <h3>Bitácora personal</h3>
+          <p>Notas breves sobre ritmo personal, lecturas y momentos cotidianos.</p>
+          <a href="bitacora-personal.html" class="card-link">Abrir subpágina →</a>
+        </article>
+
+        <article class="card" data-category="personal">
+          <span class="tag">05 · Aficiones e inquietudes</span>
+          <h3>Mis gustos e intereses</h3>
+          <p>Espacio dedicado a aquello que disfruto explorar, aprender o practicar más allá de las entregas y obligaciones.</p>
+          
+          <a href="gustos-e-intereses.html" class="card-link">Abrir subpágina de gustos e intereses →</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página con apartado de redes sociales y perfiles -->
+  <footer id="redes-pie" class="footer">
+    <div class="footer-inner">
+      <div class="footer-social">
+        <h2 class="section-tag footer-tag"><span>§03</span> REDES SOCIALES Y PERFILES</h2>
+        <div class="social-grid" aria-label="Redes sociales y perfiles en el pie de página">
+          <a href="https://github.com/alcocer-i" class="social-pill" target="_blank" rel="noopener">
+            <span class="social-name">GitHub</span>
+            <span class="social-arrow">↗</span>
+          </a>
+
+          <a href="https://www.facebook.com/tu-usuario" class="social-pill" target="_blank" rel="noopener">
+            <span class="social-name">Facebook</span>
+            <span class="social-arrow">↗</span>
+          </a>
+
+          <a href="https://www.instagram.com/eaah2342?utm_source=qr&cnvx=MWo4enZ6NWh4a2hpZA==" class="social-pill" target="_blank" rel="noopener">
+            <span class="social-name">Instagram</span>
+            <span class="social-arrow">↗</span>
+          </a>
+
+          <a href="https://www.tiktok.com/@ale871203?_r=1&_t=ZS-9C1EqEMI7SW" class="social-pill" target="_blank" rel="noopener">
+            <span class="social-name">TikTok</span>
+            <span class="social-arrow">↗</span>
+          </a>
+
+          <a href="https://medium.com/@ealcocerh22" class="social-pill" target="_blank" rel="noopener">
+            <span class="social-name">Medium</span>
+            <span class="social-arrow">↗</span>
+          </a>
+
+          <a href="https://www.linkedin.com/in/edgar-alejandro-alcocer-huanca-843470434?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="social-pill" class="link-card" target="_blank" rel="noopener" class="social-pill" target="_blank" rel="noopener">
+            <span class="social-name">LinkedIn</span>
+            <span class="social-arrow">↗</span>
+          </a>
+
+          <a href="https://orcid.org/0000-0000-0000-0000" class="social-pill" target="_blank" rel="noopener">
+            <span class="social-name">ORCID</span>
+            <span class="social-arrow">↗</span>
+          </a>
+
+          <a href="https://oercommons.org/" class="social-pill" target="_blank" rel="noopener">
+            <span class="social-name">OER Commons</span>
+            <span class="social-arrow">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Edgar Alejandro Alcocer Huanca · Arequipa, Perú</p>
+        <a href="#" class="back-to-top">Volver arriba ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

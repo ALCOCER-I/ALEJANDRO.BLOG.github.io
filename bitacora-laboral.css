@@ -1,0 +1,457 @@
+:root {
+  --bg: #f7f3ed;
+  --surface: #fffdf9;
+  --surface-alt: #efe9df;
+  --plomo-bg: #4b525a;
+  --plomo-dark: #373c42;
+  --plomo-text: #f4f6f8;
+  --plomo-muted: #ced4da;
+  --franja-bg: #2f343a;
+  --text-primary: #231f1c;
+  --text-secondary: #655d55;
+  --accent: #8c4a27;
+  --accent-hover: #6f381b;
+  --olive: #4f5d46;
+  --olive-bg: #e7ede3;
+  --border: #dfd6c7;
+  --border-box: #c9c0b2;
+  --font-serif: 'Newsreader', Georgia, serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font-serif);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Barra superior de progreso al escrolear */
+.scroll-progress-wrap {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: transparent;
+  z-index: 30;
+}
+
+.scroll-progress-bar {
+  height: 100%;
+  width: 0%;
+  background-color: var(--accent);
+  transition: width 0.1s linear;
+}
+
+/* Navegación */
+.topbar {
+  border-bottom: 1px solid var(--border);
+  background: rgba(247, 243, 237, 0.95);
+  backdrop-filter: blur(6px);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.topbar-inner {
+  max-width: 1020px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+
+.brand {
+  text-decoration: none;
+  color: var(--text-primary);
+  letter-spacing: 0.08em;
+  font-weight: 500;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text-secondary);
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active-link {
+  color: var(--accent);
+}
+
+/* Encabezado plomo */
+.plomo-hero {
+  background: linear-gradient(135deg, var(--plomo-dark) 0%, var(--plomo-bg) 100%);
+  color: var(--plomo-text);
+  padding: 68px 24px;
+  border-bottom: 1px solid #2b2f34;
+}
+
+.plomo-hero-inner {
+  max-width: 1020px;
+  margin: 0 auto;
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  letter-spacing: 0.14em;
+  color: #d6c3b3;
+  margin-bottom: 12px;
+}
+
+.plomo-hero h1 {
+  font-size: clamp(2.4rem, 5.2vw, 3.8rem);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+  margin-bottom: 14px;
+}
+
+.hero-subtitle {
+  max-width: 66ch;
+  font-size: 1.12rem;
+  color: var(--plomo-muted);
+}
+
+/* Franja destacada con imagen */
+.banner-franja {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--franja-bg);
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 2px solid var(--accent);
+  padding: 20px 24px;
+}
+
+.banner-franja::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(35, 31, 28, 0.84) 0%,
+    rgba(47, 52, 58, 0.72) 60%,
+    rgba(35, 31, 28, 0.84) 100%
+  );
+  z-index: 0;
+}
+
+.banner-franja-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 1020px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-mono);
+}
+
+.franja-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: #d98252;
+  flex-shrink: 0;
+}
+
+.franja-texto {
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+}
+
+.franja-contador {
+  margin-left: auto;
+  font-size: 0.76rem;
+  color: var(--plomo-muted);
+}
+
+/* Contenedor principal */
+.container {
+  max-width: 1020px;
+  margin: 0 auto;
+  padding: 36px 24px 80px;
+}
+
+/* Barra de años */
+.year-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.year-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.year-btn {
+  background-color: var(--surface);
+  border: 1px solid var(--border-box);
+  color: var(--text-secondary);
+  padding: 7px 15px;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.year-btn:hover {
+  border-color: var(--accent);
+  color: var(--text-primary);
+}
+
+.year-btn.active {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.scroll-hint {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--text-secondary);
+}
+
+/* Caja escroleable de la bitácora laboral */
+.bitacora-scroll-box {
+  background-color: var(--surface);
+  border: 1.5px solid var(--border-box);
+  border-radius: 12px;
+  padding: 28px;
+  max-height: 72vh;
+  overflow-y: auto;
+  box-shadow: 0 12px 28px rgba(35, 31, 28, 0.06);
+  scroll-behavior: smooth;
+}
+
+.bitacora-scroll-box::-webkit-scrollbar {
+  width: 9px;
+}
+
+.bitacora-scroll-box::-webkit-scrollbar-track {
+  background: var(--surface-alt);
+  border-radius: 999px;
+}
+
+.bitacora-scroll-box::-webkit-scrollbar-thumb {
+  background: #b7aca0;
+  border-radius: 999px;
+}
+
+.bitacora-scroll-box::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}
+
+/* Grupos por año */
+.year-group {
+  margin-bottom: 36px;
+}
+
+.year-group:last-child {
+  margin-bottom: 0;
+}
+
+.year-group.hidden {
+  display: none;
+}
+
+.year-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.year-pill {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  background-color: var(--plomo-dark);
+  color: #ffffff;
+  padding: 5px 14px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.year-line {
+  flex: 1;
+  height: 1px;
+  background-color: var(--border-box);
+}
+
+/* Separación de línea con fecha */
+.fecha-separador {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 24px 0 16px;
+}
+
+.fecha-texto {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--accent);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.fecha-linea {
+  flex: 1;
+  height: 1px;
+  border-top: 1px dashed var(--border-box);
+}
+
+/* Entrada con imagen y texto */
+.entrada-laboral {
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: minmax(220px, 300px) 1fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.entrada-laboral.entrada-invertida .entrada-media {
+  order: 2;
+}
+
+.entrada-media {
+  background-color: var(--surface);
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.entrada-media img {
+  display: block;
+  width: 100%;
+  height: 195px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.entrada-media figcaption {
+  margin-top: 7px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+}
+
+.entrada-rol {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  background-color: var(--olive-bg);
+  color: var(--olive);
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.entrada-texto h2 {
+  font-size: 1.32rem;
+  font-weight: 500;
+  line-height: 1.25;
+  margin-bottom: 10px;
+  color: var(--text-primary);
+}
+
+.entrada-texto p {
+  font-size: 1.03rem;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.entrada-texto p:last-child {
+  margin-bottom: 0;
+}
+
+/* Pie de página */
+.footer {
+  border-top: 1px solid var(--border);
+  background-color: var(--surface);
+  padding: 24px;
+}
+
+.footer-inner {
+  max-width: 1020px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.back-link {
+  text-decoration: none;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--accent);
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 780px) {
+  .entrada-laboral {
+    grid-template-columns: 1fr;
+  }
+
+  .entrada-laboral.entrada-invertida .entrada-media {
+    order: 0;
+  }
+
+  .franja-contador {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .bitacora-scroll-box {
+    max-height: none;
+    overflow-y: visible;
+    padding: 18px;
+  }
+}

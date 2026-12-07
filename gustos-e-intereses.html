@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gustos e intereses | Edgar Alejandro Alcocer Huanca</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="gustos-e-intereses.css" />
+</head>
+<body>
+
+  <!-- Barra de navegación superior -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand">EAAH / BLOG</a>
+      <nav class="nav-links" aria-label="Navegación del blog">
+        <a href="index.html">Inicio</a>
+        <a href="investigacion.html">Investigación</a>
+        <a href="practica-alumnos.html">Práctica</a>
+        <a href="bitacora-laboral.html">Bitácora laboral</a>
+        <a href="bitacora-personal.html">Bitácora personal</a>
+        <a href="gustos-e-intereses.html" class="active-link">Gustos</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Título grande sobre fondo plomo elegante -->
+  <section class="plomo-hero">
+    <div class="plomo-hero-inner">
+      <p class="eyebrow">AFICIONES · CURIOSIDAD · CONVERSACIONES Y PROPÓSITO</p>
+      <h1>Gustos e Intereses</h1>
+      <p class="hero-subtitle">
+        Espacio personal organizado en apartados de lista y apartados de texto con título para ir anotando lo que disfruto explorar.
+      </p>
+    </div>
+  </section>
+
+  <!-- Franja destacada con imagen de fondo configurable -->
+  <div class="banner-franja" data-franja-img="franja-gustos.jpg" role="region" aria-label="Franja de gustos e intereses">
+    <div class="banner-franja-inner">
+      <span class="franja-dot"></span>
+      <span class="franja-texto">GUSTOS E INTERESES</span>
+      <span class="franja-contador" id="contador-bloques">Mostrando apartados</span>
+    </div>
+  </div>
+
+  <main class="container">
+    <!-- Barra de filtro por formato de apartado -->
+    <div class="toolbar">
+      <div class="filter-bar" role="group" aria-label="Filtrar apartados por formato">
+        <button class="chip-btn active" data-formato="todos">Todos los apartados</button>
+        <button class="chip-btn" data-formato="lista">Solo listas</button>
+        <button class="chip-btn" data-formato="texto">Solo textos con título</button>
+      </div>
+    </div>
+
+    <!-- Contenedor de apartados -->
+    <div class="bloques-grid" id="bloques-grid">
+
+      <!-- APARTADO DE TEXTO CON TÍTULO -->
+      <article class="bloque-card bloque-texto" data-formato="texto">
+        <div class="bloque-meta">
+          <span class="badge badge-texto">APARTADO DE TEXTO</span>
+          <span class="bloque-sub">Aprender lejos de lo laboral</span>
+        </div>
+        <h2 class="bloque-titulo">Curiosidad por aprender de todo</h2>
+        <p class="bloque-parrafo">
+          Me encanta aprender de todo un poco más allá de lo laboral, sentir pasión por la vida, conocer gente nueva y perderme en buenas charlas, movido siempre por un deseo enorme de encontrar y construir mi propósito personal.
+        </p>
+        <p class="bloque-parrafo">
+          Aquí puedes escribir textos con título, subtítulo y los párrafos que quieras sin que se mezclen con listas.
+        </p>
+      </article>
+
+      <!-- APARTADO DE LISTA -->
+      <article class="bloque-card bloque-lista" data-formato="lista">
+        <div class="bloque-meta">
+          <span class="badge badge-lista">APARTADO DE LISTA</span>
+          <span class="bloque-sub">Temas y cosas que quiero explorar</span>
+        </div>
+        <h2 class="bloque-titulo">Lista de inquietudes y descubrimientos</h2>
+        <ul class="custom-list">
+          <li>Temas matemáticos o computacionales que quiero leer con calma</li>
+          <li>Libros, artículos o ensayos que me llaman la atención</li>
+          <li>Conversaciones o ideas que me gustaría profundizar con otras personas</li>
+          <li>Agrega aquí otro elemento de tu lista</li>
+        </ul>
+      </article>
+
+      <!-- SEGUNDO APARTADO DE TEXTO CON TÍTULO -->
+      <article class="bloque-card bloque-texto" data-formato="texto">
+        <div class="bloque-meta">
+          <span class="badge badge-texto">APARTADO DE TEXTO</span>
+          <span class="bloque-sub">Encuentros y charlas</span>
+        </div>
+        <h2 class="bloque-titulo">El valor de conocer personas y conversar</h2>
+        <p class="bloque-parrafo">
+          Usa este bloque cuando quieras contar una anécdota, describir un gusto con detalle o redactar una nota breve con su propio título.
+        </p>
+      </article>
+
+      <!-- SEGUNDO APARTADO DE LISTA -->
+      <article class="bloque-card bloque-lista" data-formato="lista">
+        <div class="bloque-meta">
+          <span class="badge badge-lista">APARTADO DE LISTA</span>
+          <span class="bloque-sub">Gustos cotidianos</span>
+        </div>
+        <h2 class="bloque-titulo">Favoritos del día a día</h2>
+        <ol class="custom-ol">
+          <li>Primer gusto o actividad favorita</li>
+          <li>Segundo gusto o actividad favorita</li>
+          <li>Tercer gusto o actividad favorita</li>
+        </ol>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>Edgar Alejandro Alcocer Huanca · Gustos e intereses</p>
+      <a href="index.html" class="back-link">← Volver al inicio</a>
+    </div>
+  </footer>
+
+  <script src="gustos-e-intereses.js"></script>
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Práctica y material de alumno | Edgar Alejandro Alcocer Huanca</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="practica-alumnos.css" />
+</head>
+<body>
+
+  <!-- Barra de navegación superior -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand">EAAH / BLOG</a>
+      <nav class="nav-links" aria-label="Navegación del blog">
+        <a href="index.html">Inicio</a>
+        <a href="investigacion.html">Investigación</a>
+        <a href="practica-alumnos.html" class="active-link">Práctica y material</a>
+        <a href="bitacora-laboral.html">Bitácora laboral</a>
+        <a href="bitacora-personal.html">Bitácora personal</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Título grande sobre fondo plomo elegante -->
+  <section class="plomo-hero">
+    <div class="plomo-hero-inner">
+      <p class="eyebrow">REPOSITORIO DOCENTE · RECURSOS PARA ESTUDIANTES</p>
+      <h1>Práctica y Material del Alumno</h1>
+      <p class="hero-subtitle">
+        Guías de ejercicios, fichas de estudio, simulacros y materiales en PDF organizados por materia y fecha.
+      </p>
+    </div>
+  </section>
+
+  <!-- Franja destacada con imagen de fondo configurable: PRÁCTICAS Y MATERIALES -->
+  <div class="banner-franja" data-franja-img="franja-practicas.jpg" role="region" aria-label="Franja de prácticas y materiales">
+    <div class="banner-franja-inner">
+      <span class="franja-dot"></span>
+      <span class="franja-texto">PRÁCTICAS Y MATERIALES</span>
+      <span class="franja-contador" id="contador-pdfs">Mostrando materiales en PDF</span>
+    </div>
+  </div>
+
+  <main class="container">
+    <!-- Caja principal de materiales en PDF -->
+    <section class="pdf-box-wrapper" aria-label="Caja de materiales en PDF">
+      <div class="box-toolbar">
+        <div class="materia-filters" role="group" aria-label="Filtrar por materia">
+          <button class="chip-btn active" data-materia="todas">Todas</button>
+          <button class="chip-btn" data-materia="matematica">Matemática</button>
+          <button class="chip-btn" data-materia="portugues">Portugués</button>
+          <button class="chip-btn" data-materia="ingles">Inglés</button>
+          <button class="chip-btn" data-materia="fisica">Física</button>
+          <button class="chip-btn" data-materia="programacion">Programación</button>
+        </div>
+
+        <div class="orden-control">
+          <label for="orden-fecha" class="orden-label">Ordenar por fecha:</label>
+          <select id="orden-fecha" class="orden-select">
+            <option value="desc">Más recientes primero</option>
+            <option value="asc">Más antiguos primero</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Caja donde van todos los PDFs -->
+      <div class="pdf-box" id="pdf-box">
+
+        <!-- EJEMPLO 1: MATEMÁTICA -->
+        <article class="pdf-item" data-materia="matematica" data-fecha="2026-11-28">
+          <div class="pdf-main">
+            <span class="pdf-badge">PDF</span>
+            <div class="pdf-info">
+              <div class="pdf-meta">
+                <span class="materia-tag">Matemática</span>
+                <time class="pdf-date" datetime="2026-11-28">28 nov 2026</time>
+              </div>
+              <h2 class="pdf-title">Guía práctica 01: Funciones, límites y ejercicios propuestos</h2>
+              <p class="pdf-desc">Problemas graduados con enfoque en razonamiento y práctica guiada.</p>
+            </div>
+          </div>
+          <div class="pdf-actions">
+            <a href="pdfs/matematica-guia-01.pdf" class="btn-pdf" target="_blank" rel="noopener">Ver / Descargar PDF ↗</a>
+          </div>
+        </article>
+
+        <!-- EJEMPLO 2: PROGRAMACIÓN -->
+        <article class="pdf-item" data-materia="programacion" data-fecha="2026-11-20">
+          <div class="pdf-main">
+            <span class="pdf-badge">PDF</span>
+            <div class="pdf-info">
+              <div class="pdf-meta">
+                <span class="materia-tag">Programación</span>
+                <time class="pdf-date" datetime="2026-11-20">20 nov 2026</time>
+              </div>
+              <h2 class="pdf-title">Material de laboratorio: Estructuras de control y ejercicios en Python</h2>
+              <p class="pdf-desc">Retos cortos, trazas de ejecución y casos prácticos para estudiantes.</p>
+            </div>
+          </div>
+          <div class="pdf-actions">
+            <a href="pdfs/programacion-lab-01.pdf" class="btn-pdf" target="_blank" rel="noopener">Ver / Descargar PDF ↗</a>
+          </div>
+        </article>
+
+        <!-- EJEMPLO 3: INGLÉS -->
+        <article class="pdf-item" data-materia="ingles" data-fecha="2026-11-12">
+          <div class="pdf-main">
+            <span class="pdf-badge">PDF</span>
+            <div class="pdf-info">
+              <div class="pdf-meta">
+                <span class="materia-tag">Inglés</span>
+                <time class="pdf-date" datetime="2026-11-12">12 nov 2026</time>
+              </div>
+              <h2 class="pdf-title">Reading &amp; Grammar Worksheet: Tenses and Academic Vocabulary</h2>
+              <p class="pdf-desc">Ficha de comprensión lectora, vocabulario clave y ejercicios de práctica.</p>
+            </div>
+          </div>
+          <div class="pdf-actions">
+            <a href="pdfs/ingles-worksheet-01.pdf" class="btn-pdf" target="_blank" rel="noopener">Ver / Descargar PDF ↗</a>
+          </div>
+        </article>
+
+        <!-- EJEMPLO 4: FÍSICA -->
+        <article class="pdf-item" data-materia="fisica" data-fecha="2026-10-30">
+          <div class="pdf-main">
+            <span class="pdf-badge">PDF</span>
+            <div class="pdf-info">
+              <div class="pdf-meta">
+                <span class="materia-tag">Física</span>
+                <time class="pdf-date" datetime="2026-10-30">30 oct 2026</time>
+              </div>
+              <h2 class="pdf-title">Práctica dirigida: Cinemática y leyes de Newton</h2>
+              <p class="pdf-desc">Ejercicios de análisis vectorial, diagramas de cuerpo libre y resolución paso a paso.</p>
+            </div>
+          </div>
+          <div class="pdf-actions">
+            <a href="pdfs/fisica-practica-01.pdf" class="btn-pdf" target="_blank" rel="noopener">Ver / Descargar PDF ↗</a>
+          </div>
+        </article>
+
+        <!-- EJEMPLO 5: PORTUGUÉS -->
+        <article class="pdf-item" data-materia="portugues" data-fecha="2026-10-18">
+          <div class="pdf-main">
+            <span class="pdf-badge">PDF</span>
+            <div class="pdf-info">
+              <div class="pdf-meta">
+                <span class="materia-tag">Portugués</span>
+                <time class="pdf-date" datetime="2026-10-18">18 oct 2026</time>
+              </div>
+              <h2 class="pdf-title">Apostila de prática: Expressões do dia a dia e compreensão textual</h2>
+              <p class="pdf-desc">Material de apoyo con diálogos, notas gramaticales y actividades prácticas.</p>
+            </div>
+          </div>
+          <div class="pdf-actions">
+            <a href="pdfs/portugues-practica-01.pdf" class="btn-pdf" target="_blank" rel="noopener">Ver / Descargar PDF ↗</a>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-msg" id="empty-msg" hidden>
+        No hay materiales en PDF registrados para esta materia todavía.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>Edgar Alejandro Alcocer Huanca · Práctica y material de alumno</p>
+      <a href="index.html" class="back-link">← Volver al inicio</a>
+    </div>
+  </footer>
+
+  <script src="practica-alumnos.js"></script>
+</body>
+</html>
