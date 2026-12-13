@@ -218,15 +218,18 @@ body {
   color: #ffffff;
 }
 
-/* Grid de apartados de lista y texto */
+/* Layout tipo masonry sin huecos verticales usando columnas CSS */
 .bloques-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 20px;
-  align-items: start;
+  column-count: 2;
+  column-gap: 20px;
 }
 
 .bloque-card {
+  display: inline-block;
+  width: 100%;
+  break-inside: avoid;
+  page-break-inside: avoid;
+  margin-bottom: 20px;
   background-color: var(--surface);
   border: 1.5px solid var(--border-box);
   border-radius: 12px;
@@ -350,6 +353,10 @@ body {
 }
 
 @media (max-width: 760px) {
+  .bloques-grid {
+    column-count: 1;
+  }
+
   .franja-contador {
     margin-left: 0;
     width: 100%;
